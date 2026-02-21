@@ -1,0 +1,163 @@
+import { ArrowUpRight, Github } from "lucide-react";
+import { AnimatedBorderButton } from "@/components/AnimatedBorderButton";
+
+const projects = [
+  {
+    title: "Able City",
+    description:
+      "A web-based navigation system that provides wheelchair-friendly routes by analyzing slope, steps, and pathway conditions. Built using Spring Boot microservices, PostGIS, and React with secure JWT authentication.",
+    image: "/projects/project1.png",
+    tags: ["Spring Boot", "React", "PostGIS", "JWT"],
+    link: "#",
+    github: "#",
+  },
+  {
+    title: "Classroom Attention Analyzer",
+    description:
+      "An IoT-based real-time monitoring system that tracks student eye movement and head pose to measure engagement levels and alerts teachers when students appear distracted or drowsy.",
+    image: "/projects/project2.png",
+    tags: ["IoT", "Computer Vision", "Embedded Systems"],
+    link: "#",
+    github: "#",
+  },
+  {
+    title: "Real-Time Chat Application",
+    description:
+      "A full-stack chat application supporting real-time messaging, typing indicators, and online presence using WebSockets. Designed with a responsive React UI for seamless communication.",
+    image: "/projects/project3.png",
+    tags: ["React", "Node.js", "WebSockets"],
+    link: "#",
+    github: "#",
+  },
+  {
+    title: "Decentralized Voting System",
+    description:
+      "A secure and transparent voting platform using smart contracts for authentication and vote validation, ensuring tamper-proof and auditable elections.",
+    image: "/projects/project4.png",
+    tags: ["Blockchain", "Smart Contracts"],
+    link: "#",
+    github: "#",
+  },
+];
+
+export const Projects = () => {
+  return (
+    <section id="projects" className="py-32 relative overflow-hidden">
+        <div className="absolute inset-0">
+        <img
+          src="/hero-bg.jpg"
+          alt="Hero image"
+          className="w-full h-full object-cover opacity-40"
+        />
+        <div className="absolute inset-0 bg-gradient-to-b from-background/20 via-background/80 to-background" />
+      </div>
+
+      
+      {/* Background Effects */}
+      <div className="absolute top-1/4 right-0 w-96 h-96 bg-primary/5 rounded-full blur-3xl" />
+      <div className="absolute bottom-1/4 left-0 w-64 h-64 bg-highlight/5 rounded-full blur-3xl" />
+
+      <div className="container mx-auto px-6 relative z-10">
+        
+        {/* Section Header */}
+        <div className="text-center mx-auto max-w-3xl mb-16">
+          <span className="text-secondary-foreground text-sm font-medium tracking-wider uppercase">
+            My Work
+          </span>
+
+          <h2 className="text-4xl md:text-5xl font-bold mt-4 mb-6 text-secondary-foreground">
+            Projects that
+            <span className="font-serif italic font-normal text-white">
+              {" "}
+              solve real problems.
+            </span>
+          </h2>
+
+          <p className="text-muted-foreground">
+            Here are some of the real-world applications I’ve built, focusing on
+            scalability, performance, and meaningful impact.
+          </p>
+        </div>
+
+        {/* Projects Grid */}
+        <div className="grid md:grid-cols-2 gap-8">
+          {projects.map((project, idx) => (
+            <div
+              key={idx}
+              className="group glass rounded-2xl overflow-hidden transition-all duration-300 hover:shadow-xl"
+            >
+              
+              {/* Image */}
+              <div className="relative overflow-hidden aspect-video">
+                <img
+                  src={project.image}
+                  alt={project.title}
+                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                />
+
+                <div className="absolute inset-0 bg-gradient-to-t from-card via-card/50 to-transparent opacity-60" />
+
+                {/* Hover Icons */}
+                <div className="absolute inset-0 flex items-center justify-center gap-4 opacity-0 group-hover:opacity-100 transition duration-300">
+                  <a
+                    href={project.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="p-3 rounded-full glass hover:bg-primary hover:text-white transition"
+                  >
+                    <ArrowUpRight className="w-5 h-5" />
+                  </a>
+
+                  <a
+                    href={project.github}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="p-3 rounded-full glass hover:bg-primary hover:text-white transition"
+                  >
+                    <Github className="w-5 h-5" />
+                  </a>
+                </div>
+              </div>
+
+              {/* Content */}
+              <div className="p-6 space-y-4">
+                <h3 className="text-xl font-semibold group-hover:text-primary transition">
+                  {project.title}
+                </h3>
+
+                <p className="text-muted-foreground text-sm">
+                  {project.description}
+                </p>
+
+                <div className="flex flex-wrap gap-2">
+                  {project.tags.map((tag, i) => (
+                    <span
+                      key={i}
+                      className="px-4 py-1.5 rounded-full bg-surface text-xs border border-border/50 text-muted-foreground hover:border-primary/50 hover:text-primary transition"
+                    >
+                      {tag}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            </div>
+          ))}
+        </div>
+
+        {/* CTA Button */}
+        <div className="text-center mt-12">
+          <a
+            href="https://github.com/naren-ariya5"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <AnimatedBorderButton>
+              View More on GitHub
+              <ArrowUpRight className="w-5 h-5" />
+            </AnimatedBorderButton>
+          </a>
+        </div>
+      </div>
+    </section>
+  );
+};
