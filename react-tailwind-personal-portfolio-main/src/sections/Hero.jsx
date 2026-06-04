@@ -91,7 +91,7 @@ export const Hero = () => {
             <Button size="lg">Contact Me</Button>
           </a>
               <a
-                href="https://drive.google.com/file/d/1LPQnZOZBic7e8sYcHUz4x2OJVW1lWTqL/view?usp=drive_link"
+                href="https://drive.google.com/file/d/1b3nTRt-VPUA5ZWvzOEoIw0h49CHpL7ob/view?usp=drive_link"
                 target="_blank"
                 rel="noopener noreferrer"
               >
