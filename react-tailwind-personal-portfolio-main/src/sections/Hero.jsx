@@ -12,17 +12,19 @@ import { AnimatedBorderButton } from "../components/AnimatedBorderButton";
 const skills = [
   "Java",
   "Spring Boot",
-  "Hibernate",
-  "ReactJs",
-  "NodeJs",
+  "Python",
+  "FastAPI",
+  "React",
+  "Node.js",
+  "REST APIs",
+  "JWT Auth",
   "PostgreSQL",
   "MongoDB",
   "Docker",
+  "Machine Learning",
+  "ESP32 & IoT",
   "Tailwind CSS",
-  "Figma",
-  "Git",
-  "Embedded & IoT",
-  "C-Programming",
+  "Git & GitHub",
 ];
 
 export const Hero = () => {
@@ -65,8 +67,8 @@ export const Hero = () => {
             <div className="animate-fade-in">
               <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass text-sm text-primary">
                 <span className="w-2 h-2 bg-primary rounded-full animate-pulse" />
-                Java Full Stack Developer • React Specialist
-              </span>
+                Aspiring SDE • Java & Python Full-Stack Developer
+                          </span>
             </div>
 
             <div className="space-y-4">
@@ -79,9 +81,8 @@ export const Hero = () => {
                   precision.
                 </span>
               </h1>
-
               <p className="text-lg text-muted-foreground max-w-lg animate-fade-in animation-delay-200">
-            Hi, I’m Naren Ariya — a Java Full Stack Developer with hands-on experience in building scalable web applications using Spring Boot, React, and modern technologies. I focus on developing efficient, real-time, and user-friendly solutions.
+Hi, I'm Naren Ariya — a B.E. ECE graduate and aspiring Software Development Engineer building full-stack applications with Java (Spring Boot), Python (FastAPI/Flask), and React. I turn ideas into live, deployed products — from accessibility-first navigation to AI-powered gas identification.
               </p>
             </div>
 
@@ -129,7 +130,7 @@ export const Hero = () => {
               <div className="relative glass rounded-3xl p-2 glow-border">
                 <img
                   src="/profile-photo.png"
-                  alt="Pedro Machado"
+                  alt="Naren Ariya"
                   className="w-full aspect-[4/5] object-cover rounded-2xl"
                 />
 
