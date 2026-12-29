@@ -14,6 +14,8 @@ const skills = [
   "Spring Boot",
   "Python",
   "FastAPI",
+  "Gen AI",
+  "LLM APIs",
   "React",
   "Node.js",
   "REST APIs",
