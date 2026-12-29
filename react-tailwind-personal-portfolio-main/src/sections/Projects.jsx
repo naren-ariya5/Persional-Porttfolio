@@ -7,7 +7,7 @@ const projects = [
     title: "Sensor Fingerprinting-Based Gas Identification",
     description:
       "Final-year team project: an Electronic Nose using ESP32 with MQ2, MQ3, and MQ135 sensors. Machine learning identifies gases (LPG, CO2, alcohol) from unique sensor-fingerprint patterns — 100% accuracy on held-out test data — with a live dashboard for real-time monitoring and alerts.",
-    image: "/hero-bg.jpg",
+        image: "/projects/project5.jpg",
     tags: ["ESP32", "IoT", "Machine Learning", "Flask"],
     link: "https://esp32-gas-detection-ml.onrender.com",
     github: "https://github.com/naren-ariya5/esp32-gas-detection-ml",
@@ -43,7 +43,7 @@ const projects = [
     title: "ClientQueue — Smart Clinic Queue",
     description:
       "A live clinic queue system where patients track their token, people ahead, and estimated waiting time right from their phone — no more crowded waiting rooms or guesswork. Deployed and publicly accessible.",
-    image: "/hero-bg.jpg",
+        image: "/projects/project6.jpg",
     tags: ["JavaScript", "Real-Time", "GitHub Pages"],
     link: "https://naren-ariya5.github.io/ClientQueue/",
     github: "https://github.com/naren-ariya5/ClientQueue",
