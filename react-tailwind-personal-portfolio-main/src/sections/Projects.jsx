@@ -27,8 +27,8 @@ const projects = [
       "An IoT + computer-vision system that measures student engagement in real time by tracking eye movement and head pose, alerting teachers when attention drops — turning classroom feedback from guesswork into data.",
     image: "/projects/project2.png",
     tags: ["IoT", "Computer Vision", "Embedded Systems"],
-    link: "#",
-    github: "#",
+        link: "https://classroom-attention-analyzer.onrender.com",
+        github: "https://github.com/naren-ariya5/classroom-attention-analyzer",
   },
   {
     title: "Decentralized Voting System",
