@@ -77,7 +77,7 @@ export const About = () => {
 
             <div className="space-y-4 text-muted-foreground animate-fade-in animation-delay-200">
   <p>
-I'm a B.E. Electronics and Communication Engineering graduate (CGPA 8.3) from Mahendra College of Engineering, Salem, now focused on becoming a Software Development Engineer. My edge is range: I build full-stack web applications and embedded IoT systems, and I ship them live.
+I'm a B.E. Electronics and Communication Engineering graduate (CGPA 7.9) from Mahendra College of Engineering, Salem, now focused on becoming a Software Development Engineer. My edge is range: I build full-stack web applications and embedded IoT systems, and I ship them live.
   </p>
 
   <p>
