@@ -77,15 +77,15 @@ export const About = () => {
 
             <div className="space-y-4 text-muted-foreground animate-fade-in animation-delay-200">
   <p>
-    I’m a driven Java Full Stack Developer who enjoys turning ideas into real, impactful applications. From building intelligent chatbots to real-time systems and accessible platforms, I focus on creating solutions that are both practical and meaningful.
+I'm a B.E. Electronics and Communication Engineering graduate (CGPA 8.3) from Mahendra College of Engineering, Salem, now focused on becoming a Software Development Engineer. My edge is range: I build full-stack web applications and embedded IoT systems, and I ship them live.
   </p>
 
   <p>
-    My core strength lies in Spring Boot, React, and modern web technologies, where I design scalable backends and smooth, responsive user interfaces. I love working on projects that challenge me to think deeper about performance, usability, and real-world impact.
+    On the software side I work with Java and Spring Boot, Python with FastAPI and Flask, React, REST APIs, JWT authentication, PostgreSQL, MongoDB, and Docker. On the hardware side I build with ESP32 and sensor arrays, and I use machine learning to turn raw sensor data into intelligent decisions.
   </p>
 
   <p>
-    Beyond coding, I’m constantly exploring new technologies, improving my problem-solving skills, and pushing myself to grow as a developer who can build not just applications—but complete experiences.
+    Every project in my portfolio is deployed and linked — live demos, source code, and documentation — because I believe the best proof of skill is working software anyone can open.
   </p>
 </div>
 
