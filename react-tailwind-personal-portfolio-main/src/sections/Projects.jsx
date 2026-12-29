@@ -47,6 +47,15 @@ const projects = [
     link: "#",
     github: "#",
   },
+    {
+    title: "ClientQueue — Smart Clinic Queue",
+    description:
+      "A live clinic queue system where patients track their token, people ahead, and estimated waiting time right from their phone — no more crowded waiting rooms or guesswork. Deployed and publicly accessible.",
+    image: "/hero-bg.jpg",
+    tags: ["JavaScript", "Real-Time", "GitHub Pages"],
+    link: "https://naren-ariya5.github.io/ClientQueue/",
+    github: "https://github.com/naren-ariya5/ClientQueue",
+  },
 ];
 
 export const Projects = () => {
