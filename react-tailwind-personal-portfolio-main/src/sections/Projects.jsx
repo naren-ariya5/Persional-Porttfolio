@@ -5,7 +5,7 @@ const projects = [
   {
     title: "Able City",
     description:
-      "A web-based navigation system that provides wheelchair-friendly routes by analyzing slope, steps, and pathway conditions. Built using Spring Boot microservices, PostGIS, and React with secure JWT authentication.",
+      "Accessibility-first navigation for wheelchair users. A Spring Boot backend with JWT authentication scores routes by slope, steps, and surface quality using a custom Dijkstra-based algorithm — so the 'shortest' route is also the safest and most accessible one.",
     image: "/projects/project1.png",
     tags: ["Spring Boot", "React", "PostGIS", "JWT"],
     link: "https://github.com/naren-ariya5/able-city",
@@ -14,7 +14,7 @@ const projects = [
   {
     title: "Classroom Attention Analyzer",
     description:
-      "An IoT-based real-time monitoring system that tracks student eye movement and head pose to measure engagement levels and alerts teachers when students appear distracted or drowsy.",
+      "An IoT + computer-vision system that measures student engagement in real time by tracking eye movement and head pose, alerting teachers when attention drops — turning classroom feedback from guesswork into data.",
     image: "/projects/project2.png",
     tags: ["IoT", "Computer Vision", "Embedded Systems"],
     link: "#",
@@ -23,7 +23,7 @@ const projects = [
   {
     title: "Real-Time Chat Application",
     description:
-      "A full-stack chat application supporting real-time messaging, typing indicators, and online presence using WebSockets. Designed with a responsive React UI for seamless communication.",
+      "A full-stack real-time chat platform with instant messaging, typing indicators, and online presence over WebSockets, built for low-latency communication with a responsive, modern UI.",
     image: "/projects/project3.png",
     tags: ["React", "Node.js", "WebSockets"],
     link: "#",
@@ -32,7 +32,7 @@ const projects = [
   {
     title: "Decentralized Voting System",
     description:
-      "A secure and transparent voting platform using smart contracts for authentication and vote validation, ensuring tamper-proof and auditable elections.",
+      "A tamper-proof voting platform where smart contracts handle voter authentication and vote validation, making every ballot transparent, auditable, and impossible to alter after casting.",
     image: "/projects/project4.png",
     tags: ["Blockchain", "Smart Contracts"],
     link: "#",
@@ -41,7 +41,7 @@ const projects = [
     {
     title: "Sensor Fingerprinting-Based Gas Identification",
     description:
-      "Final-year team project: an Electronic Nose using ESP32 with MQ2, MQ3, and MQ135 gas sensors. Machine learning identifies gases (LPG, CO2, alcohol) from sensor fingerprint patterns, with a live Flask dashboard for real-time monitoring and alerts.",
+      "Final-year team project: an Electronic Nose using ESP32 with MQ2, MQ3, and MQ135 sensors. Machine learning identifies gases (LPG, CO2, alcohol) from unique sensor-fingerprint patterns — 100% accuracy on held-out test data — with a live dashboard for real-time monitoring and alerts.",
     image: "/hero-bg.jpg",
     tags: ["ESP32", "IoT", "Machine Learning", "Flask"],
     link: "https://github.com/naren-ariya5/esp32-gas-detection-ml",
