@@ -8,8 +8,8 @@ const projects = [
       "A web-based navigation system that provides wheelchair-friendly routes by analyzing slope, steps, and pathway conditions. Built using Spring Boot microservices, PostGIS, and React with secure JWT authentication.",
     image: "/projects/project1.png",
     tags: ["Spring Boot", "React", "PostGIS", "JWT"],
-    link: "#",
-    github: "#",
+    link: "https://github.com/naren-ariya5/able-city",
+    github: "https://github.com/naren-ariya5/able-city",
   },
   {
     title: "Classroom Attention Analyzer",
