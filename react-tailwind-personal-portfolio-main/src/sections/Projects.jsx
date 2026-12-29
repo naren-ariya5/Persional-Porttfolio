@@ -141,7 +141,7 @@ const scrollByCard = (dir) => {
               {/* Content */}
               <div className="p-6 space-y-4">
                 <h3 className="text-xl font-semibold group-hover:text-primary transition">
-                  {project.title}
+                  <a href={project.link} target="_blank" rel="noopener noreferrer">{project.title}</a>
                 </h3>
 
                 <p className="text-muted-foreground text-sm">
@@ -158,8 +158,12 @@ const scrollByCard = (dir) => {
                     </span>
                   ))}
                 </div>
+                  <div className="flex gap-3 pt-2">
+                  <a href={project.link} target="_blank" rel="noopener noreferrer" className="px-4 py-2 rounded-full bg-primary text-white text-sm font-medium hover:opacity-90 transition">Live Demo</a>
+                      <a href={project.github} target="_blank" rel="noopener noreferrer" className="px-4 py-2 rounded-full glass text-sm font-medium hover:text-primary transition">GitHub</a>
               </div>
             </div>
+        </div>
           ))}
         </div>
 
