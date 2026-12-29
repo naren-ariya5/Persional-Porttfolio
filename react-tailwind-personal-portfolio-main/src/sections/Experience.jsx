@@ -3,7 +3,7 @@ const education = [
     degree: "B.E Electronics & Communication Engineering",
     college: "Mahendra College of Engineering",
     period: "2022 — 2026",
-    score: "CGPA: 8.3",
+    score: "CGPA: 7.9",
   },
   {
     degree: "HSC",
@@ -30,7 +30,7 @@ const experiences = [
   {
     role: "Junior Developer (Intern)",
     company: "DLK Software Solution",
-    period: "June 2025 — Present",
+    period: "June 2025 — October 2025",
     description:
       "Worked on web and application development using Spring Boot and modern technologies. Contributed to API integrations and collaborated with the team to build scalable solutions.",
   },
