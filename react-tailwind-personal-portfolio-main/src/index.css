@@ -418,3 +418,24 @@ body {
 /* Let the gradient shine through section background photos */
 section > .absolute.inset-0 > img { opacity: .22 !important; mix-blend-mode: screen; }
 @media (prefers-reduced-motion: reduce) { body { animation: none; } }
+
+/* ===== Glass effect only on hover v4 ===== */
+.glass, .glass-strong {
+  background: rgba(13, 20, 28, .72);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  border: 1px solid rgba(255,255,255,.08);
+  box-shadow: 0 10px 28px rgba(0,0,0,.28);
+}
+.glass::before, .glass-strong::before { opacity: 0; }
+.glass:hover, .glass-strong:hover {
+  background: linear-gradient(135deg, rgba(255,255,255,.16), rgba(255,255,255,.05) 45%, rgba(32,178,166,.12));
+  backdrop-filter: blur(22px) saturate(190%);
+  -webkit-backdrop-filter: blur(22px) saturate(190%);
+  border-color: rgba(32,178,166,.55);
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.45),
+    0 24px 55px rgba(0,0,0,.45),
+    0 0 38px rgba(32,178,166,.30);
+}
+.glass:hover::before, .glass-strong:hover::before { opacity: 1; }
