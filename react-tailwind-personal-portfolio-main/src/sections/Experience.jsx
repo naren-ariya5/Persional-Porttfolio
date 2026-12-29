@@ -21,6 +21,13 @@ const education = [
 
 const experiences = [
   {
+        role: "Python Full Stack with Gen AI (Intern)",
+        company: "KodNest",
+        period: "December 2026 — Present",
+    description:
+            "Currently interning in Python full-stack development with Generative AI — building web applications with Python backends, modern frontends, and AI-powered features using LLM APIs and prompt engineering.",
+  },
+  {
     role: "Junior Developer (Intern)",
     company: "DLK Software Solution",
     period: "June 2025 — Present",
