@@ -37,6 +37,15 @@ const projects = [
     tags: ["Blockchain", "Smart Contracts"],
     link: "#",
     github: "#",
+    },
+    {
+    title: "Sensor Fingerprinting-Based Gas Identification",
+    description:
+      "Final-year team project: an Electronic Nose using ESP32 with MQ2, MQ3, and MQ135 gas sensors. Machine learning identifies gases (LPG, CO2, alcohol) from sensor fingerprint patterns, with a live Flask dashboard for real-time monitoring and alerts.",
+    image: "/hero-bg.jpg",
+    tags: ["ESP32", "IoT", "Machine Learning", "Flask"],
+    link: "https://github.com/naren-ariya5/esp32-gas-detection-ml",
+    github: "https://github.com/naren-ariya5/esp32-gas-detection-ml",
   },
 ];
 
