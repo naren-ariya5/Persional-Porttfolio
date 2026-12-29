@@ -2,13 +2,22 @@ import { ArrowUpRight, Github } from "lucide-react";
 import { AnimatedBorderButton } from "@/components/AnimatedBorderButton";
 
 const projects = [
+    {
+    title: "Sensor Fingerprinting-Based Gas Identification",
+    description:
+      "Final-year team project: an Electronic Nose using ESP32 with MQ2, MQ3, and MQ135 sensors. Machine learning identifies gases (LPG, CO2, alcohol) from unique sensor-fingerprint patterns — 100% accuracy on held-out test data — with a live dashboard for real-time monitoring and alerts.",
+    image: "/hero-bg.jpg",
+    tags: ["ESP32", "IoT", "Machine Learning", "Flask"],
+    link: "https://esp32-gas-detection-ml.onrender.com",
+    github: "https://github.com/naren-ariya5/esp32-gas-detection-ml",
+  },
   {
     title: "Able City",
     description:
       "Accessibility-first navigation for wheelchair users. A Spring Boot backend with JWT authentication scores routes by slope, steps, and surface quality using a custom Dijkstra-based algorithm — so the 'shortest' route is also the safest and most accessible one.",
     image: "/projects/project1.png",
     tags: ["Spring Boot", "React", "PostGIS", "JWT"],
-    link: "https://github.com/naren-ariya5/able-city",
+    link: "https://able-city-8qwu.onrender.com",
     github: "https://github.com/naren-ariya5/able-city",
   },
   {
@@ -21,15 +30,6 @@ const projects = [
     github: "#",
   },
   {
-    title: "Real-Time Chat Application",
-    description:
-      "A full-stack real-time chat platform with instant messaging, typing indicators, and online presence over WebSockets, built for low-latency communication with a responsive, modern UI.",
-    image: "/projects/project3.png",
-    tags: ["React", "Node.js", "WebSockets"],
-    link: "#",
-    github: "#",
-  },
-  {
     title: "Decentralized Voting System",
     description:
       "A tamper-proof voting platform where smart contracts handle voter authentication and vote validation, making every ballot transparent, auditable, and impossible to alter after casting.",
@@ -38,14 +38,14 @@ const projects = [
     link: "#",
     github: "#",
     },
-    {
-    title: "Sensor Fingerprinting-Based Gas Identification",
+  {
+    title: "Real-Time Chat Application",
     description:
-      "Final-year team project: an Electronic Nose using ESP32 with MQ2, MQ3, and MQ135 sensors. Machine learning identifies gases (LPG, CO2, alcohol) from unique sensor-fingerprint patterns — 100% accuracy on held-out test data — with a live dashboard for real-time monitoring and alerts.",
-    image: "/hero-bg.jpg",
-    tags: ["ESP32", "IoT", "Machine Learning", "Flask"],
-    link: "https://github.com/naren-ariya5/esp32-gas-detection-ml",
-    github: "https://github.com/naren-ariya5/esp32-gas-detection-ml",
+      "A full-stack real-time chat platform with instant messaging, typing indicators, and online presence over WebSockets, built for low-latency communication with a responsive, modern UI.",
+    image: "/projects/project3.png",
+    tags: ["React", "Node.js", "WebSockets"],
+    link: "#",
+    github: "#",
   },
 ];
 
