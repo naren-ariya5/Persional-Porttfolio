@@ -36,8 +36,8 @@ const projects = [
       "A tamper-proof voting platform where smart contracts handle voter authentication and vote validation, making every ballot transparent, auditable, and impossible to alter after casting.",
     image: "/projects/project4.png",
     tags: ["Blockchain", "Smart Contracts"],
-    link: "#",
-    github: "#",
+        link: "https://decentralized-voting-system-vedg.onrender.com",
+        github: "https://github.com/naren-ariya5/decentralized-voting-system",
     },
     {
     title: "ClientQueue — Smart Clinic Queue",
