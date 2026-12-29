@@ -94,7 +94,7 @@ Hi, I'm Naren Ariya — a B.E. ECE graduate and aspiring Software Development En
             <Button size="lg">Contact Me</Button>
           </a>
               <a
-                href="https://drive.google.com/file/d/1b3nTRt-VPUA5ZWvzOEoIw0h49CHpL7ob/view?usp=drive_link"
+                href="/NarenAriya_S_Software_Engineer_Updated.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
               >
