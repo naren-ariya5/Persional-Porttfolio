@@ -1,4 +1,5 @@
-import { ArrowUpRight, Github } from "lucide-react";
+import { useRef } from "react";
+import { ArrowUpRight, Github, ChevronLeft, ChevronRight } from "lucide-react";
 import { AnimatedBorderButton } from "@/components/AnimatedBorderButton";
 
 const projects = [
@@ -38,15 +39,6 @@ const projects = [
     link: "#",
     github: "#",
     },
-  {
-    title: "Real-Time Chat Application",
-    description:
-      "A full-stack real-time chat platform with instant messaging, typing indicators, and online presence over WebSockets, built for low-latency communication with a responsive, modern UI.",
-    image: "/projects/project3.png",
-    tags: ["React", "Node.js", "WebSockets"],
-    link: "#",
-    github: "#",
-  },
     {
     title: "ClientQueue — Smart Clinic Queue",
     description:
@@ -59,6 +51,11 @@ const projects = [
 ];
 
 export const Projects = () => {
+const sliderRef = useRef(null);
+const scrollByCard = (dir) => {
+    const el = sliderRef.current;
+    if (el) el.scrollBy({ left: dir * el.clientWidth * 0.85, behavior: "smooth" });
+};
   return (
     <section id="projects" className="py-32 relative overflow-hidden">
         <div className="absolute inset-0">
@@ -98,11 +95,15 @@ export const Projects = () => {
         </div>
 
         {/* Projects Grid */}
-        <div className="grid md:grid-cols-2 gap-8">
-          {projects.map((project, idx) => (
-            <div
+                <div className="flex items-center justify-end gap-3 mb-6">
+                            <button onClick={() => scrollByCard(-1)} aria-label="Previous projects" className="p-3 rounded-full glass hover:text-primary"><ChevronLeft className="w-5 h-5" /></button>
+                    <button onClick={() => scrollByCard(1)} aria-label="Next projects" className="p-3 rounded-full glass hover:text-primary"><ChevronRight className="w-5 h-5" /></button>
+                </div>
+          <div ref={sliderRef} className="flex gap-8 overflow-x-auto snap-x snap-mandatory pb-6 px-1" style={{ scrollbarWidth: "none" }}>
+              {projects.map((project, idx) => (
+        <div
               key={idx}
-              className="group glass rounded-2xl overflow-hidden transition-all duration-300 hover:shadow-xl"
+              className="group glass rounded-2xl overflow-hidden transition-all duration-300 hover:shadow-xl snap-start shrink-0 w-[86%] sm:w-[62%] lg:w-[44%"
             >
               
               {/* Image */}
