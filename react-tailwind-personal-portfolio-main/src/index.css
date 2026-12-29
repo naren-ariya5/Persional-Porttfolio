@@ -392,3 +392,7 @@ a:focus-visible, button:focus-visible, [tabindex]:focus-visible {
   .glass, .glass-strong { will-change: auto; }
   .scroll-progress { transition: none; }
 }
+
+/* Fix: unlayered .glass position must not override Tailwind absolute badges */
+.glass.absolute, .glass-strong.absolute { position: absolute; }
+.glass.fixed, .glass-strong.fixed { position: fixed; }
